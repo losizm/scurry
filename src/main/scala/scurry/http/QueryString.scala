@@ -81,6 +81,22 @@ class QueryString private[scurry] (query: RealQueryString):
   def getValues(name: String): JList[String] =
     toJList(query.getValues(name))
 
+  /**
+   * Gets parameter values as `Integer`.
+   *
+   * @param name parameter name
+   */
+  def getIntegerValues(name: String): JList[JInteger] =
+    toJList(query.getIntValues(name).map(JInteger.valueOf))
+
+  /**
+   * Gets parameter values as `Long`.
+   *
+   * @param name parameter name
+   */
+  def getLongValues(name: String): JList[JLong] =
+    toJList(query.getLongValues(name).map(JLong.valueOf))
+
   /** Gets iterator to parameters. */
   def iterator(): JIterator[AnyRef] =
     asJava(query.toSeq.map(toParam).iterator)

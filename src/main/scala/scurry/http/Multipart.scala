@@ -66,7 +66,7 @@ class Multipart private[scurry] (mulitpart: RealMultipart):
   /**
    * Adds part.
    *
-   * @throws IllegalStateException if multipart is closed
+   * @throws java.lang.IllegalStateException if multipart is closed
    */
   def addPart(part: AnyRef): this.type = synchronized {
     if multipart != null then
@@ -83,7 +83,7 @@ class Multipart private[scurry] (mulitpart: RealMultipart):
   /**
    * Adds parts.
    *
-   * @throws IllegalStateException if multipart is closed
+   * @throws java.lang.IllegalStateException if multipart is closed
    */
   @annotation.varargs
   def addParts(parts: AnyRef*): this.type = synchronized {
@@ -96,7 +96,7 @@ class Multipart private[scurry] (mulitpart: RealMultipart):
    *
    * @param name part name
    *
-   * @throws IllegalStateException if multipart is not closed
+   * @throws java.lang.IllegalStateException if multipart is not closed
    */
   def getPart(name: String): AnyRef =
     realMultipart.getPart(name)
@@ -108,7 +108,7 @@ class Multipart private[scurry] (mulitpart: RealMultipart):
    *
    * @param name part name
    *
-   * @throws IllegalStateException if multipart is not closed
+   * @throws java.lang.IllegalStateException if multipart is not closed
    */
   def getParts(name: String): JList[AnyRef] =
     toJList(realMultipart.getParts(name), Part(_))

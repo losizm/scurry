@@ -25,7 +25,8 @@ class QueryStringSpec extends org.scalatest.flatspec.AnyFlatSpec:
       new scurry.http.QueryString(
         userId: 500,
         userName: 'me',
-        groups: ['staff', 'admin', 'sudo']
+        groupNames: ['staff', 'admin', 'sudo'],
+        groupIds: [100, 200, 300]
       )
     """).asInstanceOf[QueryString]
 
@@ -39,9 +40,25 @@ class QueryStringSpec extends org.scalatest.flatspec.AnyFlatSpec:
     assert(q.getValues("userName").size == 1)
     assert(q.getValues("userName").get(0) == "me")
 
-    assert(q.get("groups") == "staff")
-    assert(q.getValues("groups").size == 3)
-    assert(q.getValues("groups").get(0) == "staff")
-    assert(q.getValues("groups").get(1) == "admin")
-    assert(q.getValues("groups").get(2) == "sudo")
+    assert(q.get("groupNames") == "staff")
+    assert(q.getValues("groupNames").size == 3)
+    assert(q.getValues("groupNames").get(0) == "staff")
+    assert(q.getValues("groupNames").get(1) == "admin")
+    assert(q.getValues("groupNames").get(2) == "sudo")
+
+    assert(q.get("groupIds") == "100")
+    assert(q.getValues("groupIds").size == 3)
+    assert(q.getValues("groupIds").get(0) == "100")
+    assert(q.getValues("groupIds").get(1) == "200")
+    assert(q.getValues("groupIds").get(2) == "300")
+
+    assert(q.getIntegerValues("groupIds").size == 3)
+    assert(q.getIntegerValues("groupIds").get(0) == 100)
+    assert(q.getIntegerValues("groupIds").get(1) == 200)
+    assert(q.getIntegerValues("groupIds").get(2) == 300)
+
+    assert(q.getLongValues("groupIds").size == 3)
+    assert(q.getLongValues("groupIds").get(0) == 100L)
+    assert(q.getLongValues("groupIds").get(1) == 200L)
+    assert(q.getLongValues("groupIds").get(2) == 300L)
   }

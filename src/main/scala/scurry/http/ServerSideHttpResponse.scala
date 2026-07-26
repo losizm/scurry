@@ -18,9 +18,7 @@ package scurry.http
 import java.io.File
 import java.nio.file.Path
 
-import scala.language.implicitConversions
-
-import scamper.http.server.toServerHttpResponse
+import scamper.http.server.*
 
 import settings.{ ActiveServerSettings, ServerSettings }
 

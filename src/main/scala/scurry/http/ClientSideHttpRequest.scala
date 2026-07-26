@@ -15,9 +15,7 @@
  */
 package scurry.http
 
-import scala.language.implicitConversions
-
-import scamper.http.client.toClientHttpRequest
+import scamper.http.client.{ setDeflateContentEncoding, setGzipContentEncoding }
 
 private class ClientSideHttpRequest(req: RealHttpRequest) extends HttpRequest(req) with ClientSideHttpMessage with Authorization:
   def this(req: JMap[String, AnyRef]) =

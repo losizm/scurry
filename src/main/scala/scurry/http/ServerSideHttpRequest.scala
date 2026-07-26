@@ -15,9 +15,7 @@
  */
 package scurry.http
 
-import scala.language.implicitConversions
-
-import scamper.http.server.{ PathParameters, toServerHttpRequest }
+import scamper.http.server.{ PathParameters, continue, findAccepted, pathParams }
 import scamper.http.types.MediaType
 
 private class ServerSideHttpRequest(req: RealHttpRequest) extends HttpRequest(req) with ServerSideHttpMessage with Authorization:

@@ -41,7 +41,7 @@ class Cookies private[scurry] (cookies: Seq[RealCookie]):
    *
    * @param name cookie name
    *
-   * @throws IllegalStateException if cookies are not closed
+   * @throws java.lang.IllegalStateException if cookies are not closed
    */
   def get(name: String): AnyRef =
     realCookies.find(_.name == name)

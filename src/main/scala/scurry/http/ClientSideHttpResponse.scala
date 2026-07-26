@@ -15,9 +15,7 @@
  */
 package scurry.http
 
-import scala.language.implicitConversions
-
-import scamper.http.client.toClientHttpResponse
+import scamper.http.client.{ claim, request }
 
 private class ClientSideHttpResponse(res: RealHttpResponse) extends HttpResponse(res) with ClientSideHttpMessage with WwwAuthenticate:
   def this(res: JMap[String, AnyRef]) =

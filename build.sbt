@@ -6,7 +6,7 @@ description   := "The Groovy-esque wrapper for Scamper"
 homepage      := Some(url("https://github.com/losizm/scurry"))
 licenses      := List("Apache License, Version 2" -> url("http://www.apache.org/licenses/LICENSE-2.0.txt"))
 
-scalaVersion  := "3.3.5"
+scalaVersion  := "3.3.7"
 scalacOptions := Seq("-deprecation", "-feature", "-new-syntax", "-Werror", "-Yno-experimental")
 
 Compile / doc / scalacOptions := Seq(
@@ -16,7 +16,7 @@ Compile / doc / scalacOptions := Seq(
 )
 
 libraryDependencies ++= Seq(
-  "com.github.losizm" %% "scamper"         % "42.0.0" % "provided",
+  "com.github.losizm" %% "scamper"         % "44.0.0" % "provided",
   "ch.qos.logback"    %  "logback-classic" % "1.4.11" % "test",
   "com.typesafe"      %  "config"          % "1.4.3"  % "test",
   "org.apache.groovy" %  "groovy"          % "4.0.26" % "test",

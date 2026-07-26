@@ -17,9 +17,7 @@ package scurry.http
 
 import java.net.Socket
 
-import scala.language.implicitConversions
-
-import scamper.http.server.toServerHttpMessage
+import scamper.http.server.{ correlate, requestCount, server, socket }
 
 import settings.{ ActiveServerSettings, ServerSettings }
 
