@@ -1,6 +1,6 @@
 organization  := "com.github.losizm"
 name          := "scurry"
-version       := "2.0.0-SNAPSHOT"
+version       := "2.0.0"
 versionScheme := Some("early-semver")
 description   := "The Groovy-esque wrapper for Scamper"
 homepage      := Some(url("https://github.com/losizm/scurry"))

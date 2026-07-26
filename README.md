@@ -13,13 +13,13 @@ static and dynamic typing to provide a fluid programming experience.
 To get started, add **Scurry** to your sbt project:
 
 ```scala
-libraryDependencies += "com.github.losizm" %% "scurry" % "1.0.0"
+libraryDependencies += "com.github.losizm" %% "scurry" % "2.0.0"
 ```
 
 You'll need **Scamper** as well:
 
 ```scala
-libraryDependencies += "com.github.losizm" %% "scamper" % "42.0.0"
+libraryDependencies += "com.github.losizm" %% "scamper" % "44.0.0"
 ```
 
 ### HTTP Server
