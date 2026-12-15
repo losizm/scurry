@@ -16,7 +16,7 @@ Compile / doc / scalacOptions := Seq(
 )
 
 libraryDependencies ++= Seq(
-  "com.github.losizm" %% "scamper"         % "44.0.0" % "provided",
+  "com.github.losizm" %% "scamper"         % "45.0.0" % "provided",
   "ch.qos.logback"    %  "logback-classic" % "1.4.11" % "test",
   "com.typesafe"      %  "config"          % "1.4.3"  % "test",
   "org.apache.groovy" %  "groovy"          % "4.0.26" % "test",

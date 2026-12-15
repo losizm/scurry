@@ -21,7 +21,7 @@ import javax.net.ssl.TrustManager
 
 import scala.collection.mutable.ListBuffer
 
-import scamper.http.types.{ stringToMediaRange, stringToContentCodingRange }
+import scamper.http.types.{ MediaRange, ContentCodingRange }
 import scamper.http.client.ClientSettings
 
 private object toRealClientSettings extends Converter:
@@ -32,8 +32,8 @@ private object toRealClientSettings extends Converter:
     map.optionInt("readTimeout").foreach(settings.readTimeout)
     map.optionBoolean("keepAliveEnabled").foreach(settings.keepAlive)
     map.optionBoolean("cookieStoreEnabled").foreach(if _ then settings.cookies())
-    settings.accept(toSeq(map, "accept", stringToMediaRange))
-    settings.acceptEncoding(toSeq(map, "acceptEncoding", stringToContentCodingRange))
+    settings.accept(toSeq(map, "accept", MediaRange(_)))
+    settings.acceptEncoding(toSeq(map, "acceptEncoding", ContentCodingRange.parse))
     setResolveTo(map, settings)
     setTrust(map, settings)
     settings

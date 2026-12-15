@@ -6,20 +6,20 @@ The Groovy-_esque_ wrapper for [Scamper](https://github.com/losizm/scamper).
 
 Although there are no references to Groovy in codebase, this library is intended
 for Groovy developers. It defines an interface to Scamper using a mixture of
-static and dynamic typing to provide a fluid programming experience.
+static and dynamic typing to provide a smooth programming experience.
 
 ## Getting Started
 
 To get started, add **Scurry** to your sbt project:
 
 ```scala
-libraryDependencies += "com.github.losizm" %% "scurry" % "2.0.0"
+libraryDependencies += "com.github.losizm" %% "scurry" % "3.0.0"
 ```
 
 You'll need **Scamper** as well:
 
 ```scala
-libraryDependencies += "com.github.losizm" %% "scamper" % "44.0.0"
+libraryDependencies += "com.github.losizm" %% "scamper" % "45.0.0"
 ```
 
 ### HTTP Server
